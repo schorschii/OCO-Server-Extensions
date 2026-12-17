@@ -5,7 +5,7 @@ return [
 	'version' => '0.1.1',
 	'author' => 'sunlover83',
 	'oco-version-min' => '1.2.2',
-	'oco-version-max' => '1.2.99',
+	'oco-version-max' => '1.3.99',
 
 	'autoload' => __DIR__.'/lib',
 
